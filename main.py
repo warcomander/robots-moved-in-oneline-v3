@@ -20,6 +20,11 @@ JOKE = (
 
 CAP = 240
 
+# The diplomacy is the joke: one locked appliance, one celery stick as
+# the entire negotiating channel, and Kevin named like a hostage in a
+# ransom note that happens to be about dinner.
+NEGOTIATING_CHANNEL = "one celery stick, slid under the door"
+
 # Well-worn robot-joke templates the judge's brief penalizes: the entry
 # must stand on its own twist, never on one of these.
 BANISHED = ("ai'll be back", "microchip", "they took our jobs", "beep boop")
